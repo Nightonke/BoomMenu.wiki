@@ -1,5 +1,7 @@
-Add simple circle buttons with just an image for each to BMB.
 ![Simple Circle Button](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/SimpleCircleButton.png)
+
+Add simple circle buttons with just an image for each to BMB.
+
 ###Create BMB
 
 Add BMB in .xml file.
