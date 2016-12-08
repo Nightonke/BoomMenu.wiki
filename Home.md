@@ -6,12 +6,12 @@ Version 1.0.9 or below is the old-BMB, and this documentation is for new-BMB(ver
 ###Issues & Feedbacks
 Try to tell me the bugs or enhancements about BMB, or contact me with Nightonke@outlook.com / 2584541288@qq.com. 
 
-![Example1](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/text-inside-button.gif?raw=true)
-![Example2](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/ham-button.gif?raw=true)
-![Example3](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/text-outside-button.gif?raw=true)
-![Example4](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/actionbar-example.gif?raw=true)
-![Example5](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/list-example.gif?raw=true)
-![Example6](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/share-example.gif?raw=true)
+<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/text-inside-button.gif" width="300">
+<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/ham-button.gif" width="300">
+<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/text-outside-button.gif" width="300">
+<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/actionbar-example.gif" width="300">
+<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/list-example.gif" width="300">
+<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/share-example.gif" width="300">
 
 ###Documentation Chapters
 
