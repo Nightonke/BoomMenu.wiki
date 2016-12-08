@@ -14,7 +14,7 @@ Add BMB in .xml file.
     app:bmb_buttonPlaceEnum="buttonPlace_sc_9_1"
     />
 ```
-You can set button-enum, piece-place-enum and button-place-enum in .xml file with attributes or in .java file with setters. For more information and pictures about [piece-place-enum]() and [button-place-enum](), check the tables below.
+You can set button-enum, piece-place-enum and button-place-enum in .xml file with attributes or in .java file with setters. For more information and pictures about [piece-place-enum](https://github.com/Nightonke/BoomMenu/wiki/Simple-Circle-Button#piece-place-enum-for-simple-circle-button) and [button-place-enum](https://github.com/Nightonke/BoomMenu/wiki/Simple-Circle-Button#button-place-enum-for-simple-circle-button), check the tables below.
 
 ###Add Builders
 The builder of simple circle button has lots of methods to customize the boom-buttons.
@@ -88,6 +88,8 @@ for (int i = 0; i < bmb.getButtonPlaceEnum().buttonNumber(); i++) {
 After adding builders to BMB, it is ready for a boom.
 
 ### Piece Place Enum for Simple Circle Button
+All piece-place-enum and button-place-enum can be found in [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/SimpleCircleButtonActivity.java).
+
 | Number of Button | VHPiecePlaceEnum | Images |
 | :-------- | :--------| :--------|
 | 1  | VHPiecePlace\_DOT\_1 | ![](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonPictures/DOT_1.png?raw=true) | 
@@ -101,3 +103,4 @@ After adding builders to BMB, it is ready for a boom.
 | 9  | VHPiecePlace\_DOT\_9\_M | ![](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonPictures/DOT_9_1.png?raw=true)![](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonPictures/DOT_9_2.png?raw=true)![](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonPictures/DOT_9_3.png?raw=true) | 
 
 ### Button Place Enum for Simple Circle Button
+All piece-place-enum and button-place-enum can be found in [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/SimpleCircleButtonActivity.java).
