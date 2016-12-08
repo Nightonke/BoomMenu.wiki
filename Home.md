@@ -4,7 +4,7 @@ Welcome to BoomMenuButton document!
 Version 1.0.9 or below is the old-BMB, and this documentation is for new-BMB(version 2.0.0 or above). I have designed and re-written the whole project for new-BMB. So I strongly advise you to use version 2.0.0 or above to get more characteristics for a better developing.
 
 ###Issues & Feedbacks
-Try to tell me the bugs or enhancements about BMB, or contact me with Nightonke@outlook.com / 2584541288@qq.com. 
+Try to tell me the bugs or enhancements about BMB, or contact me with Nightonke@outlook.com / 2584541288@qq.com. Before doing that, having a careful read on readme, wiki and issues is really helpful. 
 
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/text-inside-button.gif" width="300">
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/ham-button.gif" width="300">
