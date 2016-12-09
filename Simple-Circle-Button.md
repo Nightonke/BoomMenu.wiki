@@ -1,4 +1,4 @@
-![Simple Circle Button](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/SimpleCircleButton.png)
+![Simple Circle Button](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/BoomButton/SimpleCircleButton.png)
 
 Add simple circle buttons with just an image for each to BMB.
 
