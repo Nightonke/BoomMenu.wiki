@@ -30,50 +30,70 @@ for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
                     Toast.makeText(SimpleCircleButtonActivity.this, "Clicked " + index, Toast.LENGTH_SHORT).show();
                 }
             })
+
             // Whether the image-view should rotate.
             .rotateImage(false)
+
             // Whether the boom-button should have a shadow effect.
             .shadowEffect(true)
+
             // Set the horizontal shadow-offset of the boom-button.
             .shadowOffsetX(20)
+
             // Set the vertical shadow-offset of the boom-button.
             .shadowOffsetY(0)
+
             // Set the radius of shadow of the boom-button.
             .shadowRadius(Util.dp2px(20))
+
             // Set the color of the shadow of boom-button.
             .shadowColor(Color.parseColor("#ee000000"))
+
             // Set the image resource when boom-button is at normal-state.
             .normalImageRes(R.drawable.jellyfish)
+
             // Set the image drawable when boom-button is at normal-state.
             .normalImageDrawable(getResources().getDrawable(R.drawable.jellyfish, null))
+
             // Set the image resource when boom-button is at highlighted-state.
             .highlightedImageRes(R.drawable.bat)
+
             // Set the image drawable when boom-button is at highlighted-state.
             .highlightedImageDrawable(getResources().getDrawable(R.drawable.bat, null))
+
             // Set the image resource when boom-button is at unable-state.
             .unableImageRes(R.drawable.butterfly)
+
             // Set the image drawable when boom-button is at unable-state.
             .unableImageDrawable(getResources().getDrawable(R.drawable.butterfly, null))
+
             // Set the rect of image.
             // By this method, you can set the position and size of the image-view in boom-button.
             // For example, builder.imageRect(new Rect(0, 50, 100, 100)) will make the
             // image-view's size to be 100 * 50 and margin-top to be 50 pixel.
             .imageRect(new Rect(Util.dp2px(10), Util.dp2px(10), Util.dp2px(70), Util.dp2px(70)))
+
             // Set the padding of image.
             // By this method, you can control the padding in the image-view.
             // For instance, builder.imagePadding(new Rect(10, 10, 10, 10)) will make the
             // image-view content 10-pixel padding to itself.
             .imagePadding(new Rect(0, 0, 0, 0))
+
             // Whether the boom-button should have a ripple effect.
             .rippleEffect(true)
+
             // The color of boom-button when it is at normal-state.
             .normalColor(Color.RED)
+
             // The color of boom-button when it is at highlighted-state.
             .highlightedColor(Color.BLUE)
+
             // The color of boom-button when it is at unable-state.
             .unableColor(Color.BLACK)
+
             // Whether the boom-button is unable, default value is false.
             .unable(false)
+
             // The radius of boom-button, in pixel.
             .buttonRadius(Util.dp2px(40));
     bmb.addBuilder(builder);
