@@ -1,7 +1,7 @@
 Listener for clicking each button or animation-states.
 
 ###Listener in Each Builder
-You can add a simple listener for each boom-button by adding to each builder of them.
+You can add a simple listener for each boom-button by adding listeners to each builder of them.
 ```
 for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
     SimpleCircleButton.Builder builder = new SimpleCircleButton.Builder()
