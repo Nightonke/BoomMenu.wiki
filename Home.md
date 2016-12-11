@@ -28,7 +28,7 @@ Add ham buttons with with a title, subtitle and image inside for each to BMB.
 6. [Share Style](https://github.com/Nightonke/BoomMenu/wiki/Share-Style)  
 Make a share-style BMB(the last gif above).
 7. [Button Place Alignments](https://github.com/Nightonke/BoomMenu/wiki/Button-Place-Alignments)  
-Place all the buttons to left or to bottom on screen.
+Place all the buttons to anywhere on screen.
 8. [Different Ways to Boom](https://github.com/Nightonke/BoomMenu/wiki/Different-Ways-to-Boom)  
 Different animations when the buttons boom or re-boom.
 9. [Ease Animations for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Ease-Animations-for-Buttons)  
