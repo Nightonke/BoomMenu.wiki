@@ -8,7 +8,7 @@
 7. [Button Place Alignments](https://github.com/Nightonke/BoomMenu/wiki/Button-Place-Alignments)
 8. [Different Ways to Boom](https://github.com/Nightonke/BoomMenu/wiki/Different-Ways-to-Boom)
 9. [Ease Animations for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Ease-Animations-for-Buttons)
-10.[Different Order for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Different-Order-for-Boom-Buttons)
+10. [Different Order for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Different-Order-for-Boom-Buttons)
 11. [Other Animations Attributes for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Different-Order-for-Buttons)
 12. [Click Event and Listener](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener)
 13. [Control BMB](https://github.com/Nightonke/BoomMenu/wiki/Control-BMB)
