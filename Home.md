@@ -53,3 +53,11 @@ How to change the size or margins of dots on BMB?
 What if I want BMB to boom in just its parent-view?
 18. [Structure for BMB](https://github.com/Nightonke/BoomMenu/wiki/Structure-for-BMB)  
 Structure for BMB when I designed it, for sharing and communicating.
+
+###ReadMe for Version 1.0.9 or Below
+If you still wanna use version 1.0.9 or below, you can find the README below:
+
+[English README](https://github.com/Nightonke/BoomMenu/blob/master/README-EN.md) 
+[中文文档](https://github.com/Nightonke/BoomMenu/blob/master/README-ZH.md)
+
+But I strongly suggest you to use the newest version.
