@@ -33,6 +33,8 @@ Place all the buttons to anywhere on screen.
 Different animations when the buttons boom or re-boom.
 9. [Ease Animations for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Ease-Animations-for-Buttons)  
 Use different and cute ease-animations for buttons.
+1. [Different Order for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Different-Order-for-Buttons)  
+Different order enum for boom-buttons.
 10. [Other Animations Attributes for Buttons](https://github.com/Nightonke/BoomMenu/wiki/Other-Animations-Attributes-for-Buttons)  
 Delay, duration, rotate-degrees...
 11. [Click Event and Listener](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener)  
