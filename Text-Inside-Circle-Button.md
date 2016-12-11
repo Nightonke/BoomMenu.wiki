@@ -19,7 +19,16 @@ Add BMB in .xml file.
 You can set button-enum, piece-place-enum and button-place-enum in .xml file with attributes or in .java file with setters. For more information and pictures about [piece-place-enum](https://github.com/Nightonke/BoomMenu/wiki/Text-Inside-Circle-Button#piece-place-enum-for-text-inside-circle-button) and [button-place-enum](https://github.com/Nightonke/BoomMenu/wiki/Text-Inside-Circle-Button#button-place-enum-for-text-inside-circle-button), check the tables below.
 
 ###Add Builders
-The builder of text inside circle button has lots of methods to customize the boom-buttons.
+The builder of text inside circle button has lots of methods to customize the boom-buttons. **Needn't to set every attributes for boom-buttons, just customize what you want.** For example:
+```
+for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
+    TextInsideCircleButton.Builder builder = new TextInsideCircleButton.Builder()
+            .normalImageRes(R.drawable.butterfly)
+            .normalText("Butter Doesn't fly!");
+    bmb.addBuilder(builder);
+}
+```
+But if you wanna customize more attributes:
 ```
 for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
     TextInsideCircleButton.Builder builder = new TextInsideCircleButton.Builder()
@@ -153,15 +162,6 @@ for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
 
             // The radius of boom-button, in pixel.
             .buttonRadius(Util.dp2px(40));
-    bmb.addBuilder(builder);
-}
-```
-**Needn't to set every attributes for boom-buttons, just customize what you want.** For example:
-```
-for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
-    TextInsideCircleButton.Builder builder = new TextInsideCircleButton.Builder()
-            .normalImageRes(R.drawable.butterfly)
-            .normalText("Butter Doesn't fly!");
     bmb.addBuilder(builder);
 }
 ```
