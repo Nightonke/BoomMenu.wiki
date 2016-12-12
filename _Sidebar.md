@@ -17,4 +17,5 @@
 16. [Use BMB in Fragment](https://github.com/Nightonke/BoomMenu/wiki/Use-BMB-in-Fragment)
 17. [Attributes for BMB or Pieces on BMB](https://github.com/Nightonke/BoomMenu/wiki/Attributes-for-BMB-or-Pieces-on-BMB)
 18. [Cache Optimization & Boom Area](https://github.com/Nightonke/BoomMenu/wiki/Cache-Optimization-&-Boom-Area)
+1. [Version History](https://github.com/Nightonke/BoomMenu/wiki/Version-History)
 19. [Structure for BMB](https://github.com/Nightonke/BoomMenu/wiki/Structure-for-BMB)
