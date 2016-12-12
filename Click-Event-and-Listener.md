@@ -64,3 +64,10 @@ bmb.setOnBoomListener(new OnBoomListenerAdapter() {
     }
 });
 ```
+
+###State of BMB
+Get the states of BMB by:
+```
+bmb.isBoomed();    // Whether the BMB is boomed.
+bmb.isReBoomed();  // Whether the BMB is re-boomed.
+```
