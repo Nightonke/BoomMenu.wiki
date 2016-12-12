@@ -51,6 +51,8 @@ Example for use BMB in fragment.
 How to change the size or margins of dots on BMB?
 17. [Cache Optimization & Boom Area](https://github.com/Nightonke/BoomMenu/wiki/Cache-Optimization-&-Boom-Area)  
 What if I want BMB to boom in just its parent-view?
+1. [Version History](https://github.com/Nightonke/BoomMenu/wiki/Version-History)  
+What's more for every version?  
 18. [Structure for BMB](https://github.com/Nightonke/BoomMenu/wiki/Structure-for-BMB)  
 Structure for BMB when I designed it, for sharing and communicating.
 
