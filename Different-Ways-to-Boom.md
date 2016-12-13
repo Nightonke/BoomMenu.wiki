@@ -31,3 +31,6 @@ The default value is `BoomEnum.HORIZONTAL_THROW_2`, check the effects and enums 
 
 7. `BoomEnum.BoomEnum.HORIZONTAL_THROW_2`(in .java) or `app:bmb_boomEnum="boomHorizontalThrow_2"`(in .xml)  
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/boom-enum/boom-enum-horizontal-throw-2.png">  
+
+8. `BoomEnum.BoomEnum.RANDOM`(in .java) or `app:bmb_boomEnum="boomRandom"`(in .xml)  
+This boom-enum will randomly pick up the other boom-enums to make animations.
