@@ -14,3 +14,9 @@ The whole start.
 
 ####V2.0.3
 1. Fix some bugs in low android system.
+
+####V2.0.4
+1. Optimize some animations.
+2. Add some methods for builder to set color by resource. Check the wiki of boom-buttons for details.
+3. [Now you can re-boom BMB by clicking back-button](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener#re-boom-bmb-when-back-button-is-clicked).
+4. Adjust some default values.
