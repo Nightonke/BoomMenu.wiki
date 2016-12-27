@@ -20,3 +20,8 @@ The whole start.
 2. Add some methods for builder to set color by resource. Check the wiki of boom-buttons for details.
 3. [Now you can re-boom BMB by clicking back-button](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener#re-boom-bmb-when-back-button-is-clicked).
 4. Adjust some default values.
+
+####V2.0.5
+1. Update build sdk version to 25.
+2. Try to fix bug "Different effects by the HamButton".
+3. Try to fix bug "App Crashes on click".
