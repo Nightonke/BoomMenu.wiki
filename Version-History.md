@@ -25,3 +25,6 @@ The whole start.
 1. Update build sdk version to 25.
 2. Try to fix bug "Different effects by the HamButton".
 3. Try to fix bug "App Crashes on click".
+
+####V2.0.6
+1. delete allowBackup attribute in AndroidManifest.xml of BMB module.
