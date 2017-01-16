@@ -69,3 +69,12 @@ app:bmb_buttonHorizontalMargin="20dp"
 app:bmb_buttonVerticalMargin="20dp"
 app:bmb_buttonInclinedMargin="30dp"
 ```
+
+####For Background Color When Booming
+```
+bmb.setDimColor(Color.parseColor("#55000000"))
+```
+Or in .xml:
+```
+app:bmb_dimColor="#55000000"
+```
