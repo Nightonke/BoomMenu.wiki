@@ -28,3 +28,6 @@ The whole start.
 
 ####V2.0.6
 1. delete allowBackup attribute in AndroidManifest.xml of BMB module.
+
+####V2.0.7
+1. Now BMB is able to work in battery saver mode(duration of animations is set to zero).
