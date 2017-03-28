@@ -64,7 +64,10 @@ After setting the corner radius of the pieces:
 This attribute is useful when you want square buttons but not round:  
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/square.png" width=500/>
 
-For more information about square buttons, check
+For more information about square buttons, check:  
+[Square Simple Circle Button](https://github.com/Nightonke/BoomMenu/wiki/Simple-Circle-Button#square-button)  
+[Square Text Inside Circle Button](https://github.com/Nightonke/BoomMenu/wiki/Text-Inside-Circle-Button#square-button)  
+[Square Text Outside Button](https://github.com/Nightonke/BoomMenu/wiki/Text-Outside-Circle-Button#square-button)  
 
 #### For Boom-Buttons on BMB
 ```
