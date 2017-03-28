@@ -1,9 +1,9 @@
 Welcome to BoomMenuButton document!
 
-###About Versions
+### About Versions
 Version 1.0.9 or below is the old-BMB, and this documentation is for new-BMB(version 2.0.0 or above). I have designed and re-written the whole project for new-BMB. So I strongly advise you to use version 2.0.0 or above to get more characteristics for a better developing.
 
-###Issues & Feedbacks
+### Issues & Feedbacks
 Try to tell me the bugs or enhancements about BMB, or contact me with Nightonke@outlook.com / 2584541288@qq.com. Before doing that, having a careful read on readme, wiki and issues is really helpful. 
 
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/text-inside-button.gif" width="300">
@@ -43,6 +43,8 @@ Listener for clicking each button or animation-states.
 Boom or re-boom BMB programmatically.
 13. [Use BMB in Action Bar](https://github.com/Nightonke/BoomMenu/wiki/Use-BMB-in-Action-Bar)  
 How to put BMB in action bar?
+1. [Use BMB in Tool Bar](https://github.com/Nightonke/BoomMenu/wiki/Use-BMB-in-Tool-Bar)  
+How to put BMB in tool bar?
 14. [Use BMB in List](https://github.com/Nightonke/BoomMenu/wiki/Use-BMB-in-List)  
 Matters need attention when you need a BMB in list-view or recycler-view.
 15. [Use BMB in Fragment](https://github.com/Nightonke/BoomMenu/wiki/Use-BMB-in-Fragment)  
@@ -55,8 +57,10 @@ What if I want BMB to boom in just its parent-view?
 What's more for every version?  
 18. [Structure for BMB](https://github.com/Nightonke/BoomMenu/wiki/Structure-for-BMB)  
 Structure for BMB when I designed it, for sharing and communicating.
+1. [Change Boom Buttons Dynamically](https://github.com/Nightonke/BoomMenu/wiki/Change-Boom-Buttons-Dynamically)
+Change Boom Buttons Dynamically.
 
-###ReadMe for Version 1.0.9 or Below
+### ReadMe for Version 1.0.9 or Below
 If you still wanna use version 1.0.9 or below, you can find the README below:
 
 [English README](https://github.com/Nightonke/BoomMenu/blob/master/README-EN.md) 
