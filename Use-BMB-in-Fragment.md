@@ -1,6 +1,6 @@
 Example for use BMB in fragment.
 
-###Use BMB in Fragment
+### Use BMB in Fragment
 When use BMB in fragment, notice that set BMB's "inFragment" attribute to true by:
 ```
 bmb.setInFragment(true);
