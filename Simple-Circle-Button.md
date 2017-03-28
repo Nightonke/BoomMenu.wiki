@@ -2,7 +2,7 @@
 
 Add simple circle buttons with just an image for each to BMB.
 
-###Create BMB
+### Create BMB
 
 Add BMB in .xml file.
 
@@ -18,7 +18,7 @@ Add BMB in .xml file.
 ```
 You can set button-enum, piece-place-enum and button-place-enum in .xml file with attributes or in .java file with setters. For more information and pictures about [piece-place-enum](https://github.com/Nightonke/BoomMenu/wiki/Simple-Circle-Button#piece-place-enum-for-simple-circle-button) and [button-place-enum](https://github.com/Nightonke/BoomMenu/wiki/Simple-Circle-Button#button-place-enum-for-simple-circle-button), check the tables below.
 
-###Add Builders
+### Add Builders
 The builder of simple circle button has lots of methods to customize the boom-buttons. **Needn't to set every attributes for boom-buttons, just customize what you want.** For example:
 ```
 for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
@@ -151,7 +151,7 @@ And to make the transformation natural, you may want to make the pieces square, 
 All piece-place-enum and button-place-enum can be found in [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/SimpleCircleButtonActivity.java).
 
 1. PiecePlaceEnum.DOT_1(in .java) or bmb_piecePlace_dot_1(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/piece-place-enum/piece-place-enum-dot-1.png" width="100">   
+    <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/piece-place-enum/piece-place-enum-dot-1.png" width="100">  
 2. PiecePlaceEnum.DOT_2_M(in .java) or bmb_piecePlace_dot_2_M(in .xml)  
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/piece-place-enum/piece-place-enum-dot-2-1.png" width="100"><img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/piece-place-enum/piece-place-enum-dot-2-2.png" width="100">  
 3. PiecePlaceEnum.DOT_3_M(in .java) or bmb_piecePlace_dot_3_M(in .xml)  
@@ -174,7 +174,7 @@ src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/piece-place-enum
 All piece-place-enum and button-place-enum can be found in [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/SimpleCircleButtonActivity.java).
 
 1. ButtonPlaceEnum.SC_1(in .java) or bmb_buttonPlace_sc_1(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/button-place-enum/simple-circle-button/button-place-enum-sc-1.png" width="100">   
+    <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/button-place-enum/simple-circle-button/button-place-enum-sc-1.png" width="100">   
 2. ButtonPlaceEnum.SC_2_M(in .java) or bmb_buttonPlace_sc_2_M(in .xml)  
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/button-place-enum/simple-circle-button/button-place-enum-sc-2-1.png" width="100"><img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/button-place-enum/simple-circle-button/button-place-enum-sc-2-2.png" width="100">  
 3. ButtonPlaceEnum.SC_3_M(in .java) or bmb_buttonPlace_sc_3_M(in .xml)  
