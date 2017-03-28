@@ -1,0 +1,2 @@
+### Use BMB in Action Bar
+BMB is easy to use in tool bar to act as a menu button. Check the [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/ToolBarActivity.java) for more details.
