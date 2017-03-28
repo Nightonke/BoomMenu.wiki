@@ -2,7 +2,7 @@ How to put BMB in action bar?
 
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/actionbar-example.gif">
 
-###Use BMB in Action Bar
+### Use BMB in Action Bar
 BMB is easy to use in action bar to act as a menu button. Check the [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/ActionBarActivity.java) for more details.
 
 1. Create a Custom Action Bar.
