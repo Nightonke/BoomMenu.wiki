@@ -1,6 +1,6 @@
 Boom or re-boom BMB programmatically.
 
-###Control BMB
+### Control BMB
 Check the [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/ControlActivity.java) for more details.
 
 1. Boom!
