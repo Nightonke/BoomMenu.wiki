@@ -127,7 +127,7 @@ for (int i = 0; i < bmb.getPiecePlaceEnum().pieceNumber(); i++) {
             .buttonCornerRadius(Util.dp2px(20))
 
             // Whether the button is a circle shape.
-            .isRound(false)
+            .isRound(false);
     bmb.addBuilder(builder);
 }
 ```
