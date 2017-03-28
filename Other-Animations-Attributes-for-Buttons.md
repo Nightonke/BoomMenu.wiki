@@ -1,6 +1,6 @@
 Delay, duration, rotate-degrees, frames...
 
-###Other Animation Attributes
+### Other Animation Attributes
 Set other animation attributes by:
 ```
 bmb.setShowDelay(0);
