@@ -2,7 +2,7 @@ Make a share-style BMB.
 
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/share-example.gif">
 
-###Share Style
+### Share Style
 BMB is able to act as a share-action-button. Check the [demo](https://github.com/Nightonke/BoomMenu/blob/master/app/src/main/java/com/nightonke/boommenusample/ShareActivity.java) for details.
 
 1. Set the piece-place-enum of BMB to share-style.
