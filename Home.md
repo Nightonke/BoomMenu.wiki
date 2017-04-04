@@ -13,7 +13,7 @@ Try to tell me the bugs or enhancements about BMB, or contact me with Nightonke@
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/list-example.gif" width="300">
 <img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/share-example.gif" width="300">
 
-###Documentation Chapters
+### Documentation Chapters
 
 1. [Basic Usage](https://github.com/Nightonke/BoomMenu/wiki/Basic-Usage)  
 How to use BMB in just several lines of code?
