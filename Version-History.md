@@ -1,37 +1,5 @@
 What's more for every version?
 
-#### V2.0.0
-The whole start.
-
-#### V2.0.1
-1. [State-getter](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener#state-of-bmb) for BMB.
-2. Now BMB has click-effect in action-bar/list-view/recycler-view.
-3. Now boom-buttons of BMB are not able to click at the same time.
-
-#### V2.0.2
-1. Now the colors of boom-buttons and pieces are able to be different. Use `builder.pieceColor(Color.WHITE)` to set the color of piece. BMB will do a color-transform animation for every boom-button whose piece-color and button-color are different. Check the [Action Bar Gif](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/actionbar-example.gif) and [Share Gif](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/share-example.gif) in README and first page of wiki to see the effect.
-2. Fix some bugs.
-
-#### V2.0.3
-1. Fix some bugs in low android system.
-
-#### V2.0.4
-1. Optimize some animations.
-2. Add some methods for builder to set color by resource. Check the wiki of boom-buttons for details.
-3. [Now you can re-boom BMB by clicking back-button](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener#re-boom-bmb-when-back-button-is-clicked).
-4. Adjust some default values.
-
-#### V2.0.5
-1. Update build sdk version to 25.
-2. Try to fix bug "Different effects by the HamButton".
-3. Try to fix bug "App Crashes on click".
-
-#### V2.0.6
-1. delete allowBackup attribute in AndroidManifest.xml of BMB module.
-
-#### V2.0.7
-1. Now BMB is able to work in battery saver mode(duration of animations is set to zero).
-
 #### V2.0.8
 1. Delete the blank after the enum of button place enum of ham button.
 2. Fix a little bug of inclined distance of pieces.
@@ -43,3 +11,35 @@ The whole start.
 5. Support piece corner radius.
 6. Support change boom buttons' content(image, text and sub-text) dynamically.  
  [Change Boom Button Dynamically](https://github.com/Nightonke/BoomMenu/wiki/Change-Boom-Buttons-Dynamically)
+
+#### V2.0.7
+1. Now BMB is able to work in battery saver mode(duration of animations is set to zero).
+
+#### V2.0.6
+1. delete allowBackup attribute in AndroidManifest.xml of BMB module.
+
+#### V2.0.5
+1. Update build sdk version to 25.
+2. Try to fix bug "Different effects by the HamButton".
+3. Try to fix bug "App Crashes on click".
+
+#### V2.0.4
+1. Optimize some animations.
+2. Add some methods for builder to set color by resource. Check the wiki of boom-buttons for details.
+3. [Now you can re-boom BMB by clicking back-button](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener#re-boom-bmb-when-back-button-is-clicked).
+4. Adjust some default values.
+
+#### V2.0.3
+1. Fix some bugs in low android system.
+
+#### V2.0.2
+1. Now the colors of boom-buttons and pieces are able to be different. Use `builder.pieceColor(Color.WHITE)` to set the color of piece. BMB will do a color-transform animation for every boom-button whose piece-color and button-color are different. Check the [Action Bar Gif](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/actionbar-example.gif) and [Share Gif](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/share-example.gif) in README and first page of wiki to see the effect.
+2. Fix some bugs.
+
+#### V2.0.1
+1. [State-getter](https://github.com/Nightonke/BoomMenu/wiki/Click-Event-and-Listener#state-of-bmb) for BMB.
+2. Now BMB has click-effect in action-bar/list-view/recycler-view.
+3. Now boom-buttons of BMB are not able to click at the same time.
+
+#### V2.0.0
+The whole start.
