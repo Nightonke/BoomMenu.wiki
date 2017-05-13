@@ -1,6 +1,6 @@
 ![Text Outside Circle Button](https://github.com/Nightonke/BoomMenu/blob/master/Pictures/BoomButton/TextOutsideCircleButton.png)
 
-Add text outside circle buttons with a text and image outside for each to BMB.
+Add text outside circle buttons with a text outside and an image inside for each to BMB.
 
 ### Create BMB
 
