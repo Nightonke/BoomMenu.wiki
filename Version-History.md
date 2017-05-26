@@ -2,9 +2,9 @@ What's more for every version?
 
 #### V2.1.0
 
-1. Support customize numbers and positions of pieces and boom-buttons.
+1. Support [customize numbers and positions](https://github.com/Nightonke/BoomMenu/wiki/Custom-Position) of pieces and boom-buttons.
 2. Support [draggable](https://github.com/Nightonke/BoomMenu/wiki/Attributes-for-BMB-or-Pieces-on-BMB#for-draggable-bmb).
-3. Support fade-views on BMB.
+3. Support [fade-views](https://github.com/Nightonke/BoomMenu/wiki/Fade-Views) on BMB.
 4. Support [3D animations](https://github.com/Nightonke/BoomMenu/wiki/Other-Animations-Attributes-for-Buttons#3d-animation) of boom-buttons.
 5. Correct some orders of piece-placing and button-placing. Now pieces and boom-buttons are placed from left-top to right-bottom.
 6. Support [auto-boom and auto-boom-immediately](https://github.com/Nightonke/BoomMenu/wiki/Control-BMB) of BMB, which is helpful when BMB is supposed to boom at start-up.
