@@ -1,5 +1,11 @@
 What's more for every version?
 
+#### V2.1.1
+1. Add an exception-protect to the bug [issue 134](https://github.com/Nightonke/BoomMenu/issues/134).
+2. Expose the 'button' layout of boom-button for [issue 117](https://github.com/Nightonke/BoomMenu/issues/117).
+3. Boom-button is able to access from builder.
+4. Orientation-adaptable for [issue 147](https://github.com/Nightonke/BoomMenu/issues/147).
+
 #### V2.1.0
 
 1. Support [customize numbers and positions](https://github.com/Nightonke/BoomMenu/wiki/Custom-Position) of pieces and boom-buttons.
